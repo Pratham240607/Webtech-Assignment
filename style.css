@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    background: linear-gradient(135deg, #2e0249, #570a57);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Added borders to all major sections  */
+header, main, section, form, .php-output {
+    border: 2px solid #f806cc; /* Bright Pink Border  */
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 850px;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.navbar {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 15px;
+    border-radius: 50px;
+    margin-bottom: 30px;
+    border: 1px solid #f806cc; /* Navigation border  */
+}
+
+.navbar a {
+    color: #f806cc;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Image border and spacing  */
+img {
+    border: 3px solid #f806cc; /* Image Border  */
+    border-radius: 10px;
+    padding: 5px;
+}
+
+input, textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 2px solid #f806cc; /* Input borders  */
+    background: #1a1a1a;
+    color: white;
+}
+
+input[type="submit"], button {
+    background: #f806cc;
+    color: white;
+    border: 2px solid white; /* Button border  */
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: bold;
+}

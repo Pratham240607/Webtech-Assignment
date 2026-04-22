@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Me - Pratham Padwal</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Internal CSS for page-specific styling  */
+        .content-container {
+            border: 2px solid #f806cc; /* Purple-Pink Border  */
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            border-radius: 15px;
+            background: rgba(0, 0, 0, 0.2);
+        }
+        /* Inline-style list for the details you requested */
+        .inline-list {
+            list-style: none;
+            padding: 0;
+            border: 1px solid #a91079; /* Border for the list area  */
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .inline-list li {
+            display: inline; /* Displays details in a single line */
+            margin-right: 15px;
+            padding: 5px 10px;
+            border-right: 1px solid #f806cc; /* Border between items  */
+        }
+        .inline-list li:last-child {
+            border-right: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" style="border: 2px solid #f806cc;"> <a href="index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="contact.php">Contact</a>
+    </nav>
+
+    <div class="content-container">
+        <h1>About Me</h1>
+        <h3>Pratham Padwal</h3>
+        
+        <p>Student Details (Inline View):</p>
+        <ul class="inline-list">
+            <li style="border: 1px solid #f806cc; border-radius: 5px;"><strong>Age:</strong> 18</li>
+            <li style="border: 1px solid #f806cc; border-radius: 5px;"><strong>Course:</strong> B.Tech (Poornima University)</li>
+            <li style="border: 1px solid #f806cc; border-radius: 5px;"><strong>Home:</strong> J&K</li>
+            <li style="border: 1px solid #f806cc; border-radius: 5px;"><strong>School:</strong> KV5 Jaipur</li>
+        </ul>
+
+        <p style="margin-top: 20px;">I am currently living in Jaipur to pursue my higher education.</p>
+        
+        <button onclick="showEducationMessage()" style="border: 2px solid white;">More Info</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
